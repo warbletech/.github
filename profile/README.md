@@ -83,6 +83,11 @@ The public umbrella repository is still named [`warbletech/warble-army`](https:/
     <td>MCP server for Kubernetes ops (formerly Starling MCP). Scan manifests, read live clusters, remediate. The community plugin is a read-only MCP surface for Grok and Antigravity. No unique official mark has been published yet, so the Warble icon stands in.</td>
   </tr>
   <tr>
+    <td align="center"><img src="assets/warble-icon.png" width="48" alt="Ruffle EX"></td>
+    <td><a href="https://github.com/warbletech/starling-ex"><strong>Ruffle EX</strong></a></td>
+    <td>Kubernetes operator for functions, alerts, and API keys, with an MCP endpoint. Formerly Starling EX. Chart and module names stay <code>starling-ex</code> until a later cutover. The ruffle bird is the mascot. No unique official mark is published yet, so the Warble icon stands in.</td>
+  </tr>
+  <tr>
     <td align="center"><img src="assets/warble-icon.png" width="48" alt="warble-flock"></td>
     <td><a href="https://github.com/warbletech/warble-army"><strong>warble-flock</strong></a></td>
     <td>Kubernetes agents + MCP umbrella (ShrikeOps, Heron Ops, Ruffle MCP). Formerly Warble Army. The GitHub repository name has not changed yet.</td>
@@ -95,7 +100,7 @@ The public umbrella repository is still named [`warbletech/warble-army`](https:/
   <tr>
     <td align="center"><img src="assets/logo-warbleoss.png" width="48" alt="WarbleOSS"></td>
     <td><a href="https://warbleoss.org/"><strong>warbleoss.org</strong></a><br><a href="https://github.com/warbletech/warbleoss.org">warbletech/warbleoss.org</a></td>
-    <td>Open-source home for warble-flock (ShrikeOps, Heron Ops, Starling-EX Community).</td>
+    <td>Open-source home for warble-flock (ShrikeOps, Heron Ops, Ruffle EX). The operator repository is still named starling-ex.</td>
   </tr>
   <tr>
     <td align="center"><img src="assets/logo-warble-community.png" width="48" alt="Warble Community"></td>
@@ -154,6 +159,11 @@ Product marks below are the ones shown on the [fitment guide](https://warbleclou
     <td align="center"><img src="assets/logo-finops.svg" width="48" alt="FinOps"></td>
     <td><a href="https://warblecloud.com/fitment"><strong>FinOps</strong></a></td>
     <td>SLO-guarded cost rightsizing, including GPU / neocloud (fitment copy). Listed on fitment as a separate mark from Hummingbird.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/warble-icon.png" width="48" alt="Conformity"></td>
+    <td><a href="https://github.com/warbletech/warble-conformity"><strong>Conformity</strong></a></td>
+    <td>Enterprise control map for AI use in finance and governance. A named person still approves writes. It is a checklist and evidence pack, not a certification and not a regulator opinion.</td>
   </tr>
   <tr>
     <td align="center"><img src="assets/logo-sovereign-agent.svg" width="48" alt="Sovereign Agent"></td>
@@ -234,6 +244,8 @@ These items are underway in public repos or issues. They are **not generally ava
 
 - **Reusable GitHub agentic workflows.** This repository adopts the [Central Agentic Ops Documentation Pages pattern](https://githubnext.github.io/gh-cao/deployment-actions/#building-the-synthetic-pages-demo): a GitHub Pages site that publishes documentation plus a clearly labeled **synthetic** enterprise demo, with no operational evidence and no live services. Broader use of [githubnext/agentics](https://github.com/githubnext/agentics) / `gh-aw` across the org is still ahead. Preview, once Pages is enabled: `https://warbletech.github.io/.github/`.
 - **warble-flock rename.** The product formerly called Warble Army is now **warble-flock**. Rollout of the new name in nav and marketing copy is tracked in [warble-core#272](https://github.com/warbletech/warble-core/issues/272). The public umbrella repo is still [`warbletech/warble-army`](https://github.com/warbletech/warble-army).
+- **Ruffle EX.** The operator formerly called Starling EX is **Ruffle EX** in public copy. The repository, Helm chart, and Go module stay [`starling-ex`](https://github.com/warbletech/starling-ex).
+- **Conformity.** [`warbletech/warble-conformity`](https://github.com/warbletech/warble-conformity) is the enterprise control map for finance and governance. It does not claim SOC 2, HIPAA, ISO, or a regulatory approval.
 - **Ruffle MCP community project.** User-facing copy was updated to **Ruffle MCP** (formerly Starling MCP) in [warble-core#262](https://github.com/warbletech/warble-core/pull/262). The public repositories and the community plugin are still named `starling` and `starling-community`.
 - **CNCF Sandbox application.** A Sandbox application draft for the open flock is kept at [`docs/cncf/SANDBOX_APPLICATION.md`](https://github.com/warbletech/warble-army/blob/main/docs/cncf/SANDBOX_APPLICATION.md). [warbleoss.org/CNCF.md](https://github.com/warbletech/warbleoss.org/blob/main/CNCF.md) tracks readiness; the project is **not** a CNCF project until the TOC accepts an application filed on [`cncf/sandbox`](https://github.com/cncf/sandbox).
 - **FRAKMA-X Linux Foundation wing.** [warbleoss.org](https://warbleoss.org) describes the Frakma-X LF wing as forming, separate from the commercial FRAKMA surface at [frakma.io](https://frakma.io).
