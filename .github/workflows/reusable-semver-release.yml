@@ -1,0 +1,95 @@
+name: Reusable Semver Release
+
+on:
+  workflow_call:
+    inputs:
+      tag:
+        description: Semver tag including leading v (e.g. v1.2.3)
+        required: true
+        type: string
+      title:
+        description: Release title (defaults to tag)
+        required: false
+        type: string
+        default: ""
+      generate_notes:
+        description: Let GitHub generate release notes
+        required: false
+        type: boolean
+        default: true
+      prerelease:
+        required: false
+        type: boolean
+        default: false
+      make_latest:
+        required: false
+        type: boolean
+        default: true
+
+jobs:
+  release:
+    name: Create GitHub Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate tag
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+([.-].+)?$ ]]; then
+            echo "::error::tag must look like v1.2.3 (got: $TAG)"
+            exit 1
+          fi
+          echo "tag=$TAG" >> "$GITHUB_ENV"
+
+      - name: Ensure annotated tag exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            echo "Tag $TAG already exists locally"
+          elif git ls-remote --tags origin "refs/tags/$TAG" | grep -q .; then
+            git fetch origin "refs/tags/$TAG:refs/tags/$TAG"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git tag -a "$TAG" -m "Release $TAG"
+            git push origin "refs/tags/$TAG"
+          fi
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          set -euo pipefail
+          TITLE="${TITLE:-$TAG}"
+          NOTES_FLAG=()
+          if [ "${{ inputs.generate_notes }}" = "true" ]; then
+            NOTES_FLAG+=(--generate-notes)
+          fi
+          PRE_FLAG=()
+          if [ "${{ inputs.prerelease }}" = "true" ]; then
+            PRE_FLAG+=(--prerelease)
+          fi
+          LATEST_FLAG=(--latest=${{ inputs.make_latest }})
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — leaving it in place"
+          else
+            gh release create "$TAG" \
+              --repo "${{ github.repository }}" \
+              --title "$TITLE" \
+              "${NOTES_FLAG[@]}" \
+              "${PRE_FLAG[@]}" \
+              "${LATEST_FLAG[@]}"
+          fi
