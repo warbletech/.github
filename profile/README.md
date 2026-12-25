@@ -48,7 +48,20 @@
 
 # Warble Cloud
 
-A premium cloud + AI platform by [ChirpStack LLP](https://chirpstackindia.com) (India) and WarbleCloud LLC (United States) — Ruffle MCP, Reflexion, FRAKMA, Avirka, and warble-flock. Birds of a feather.
+**AI-native operations for infrastructure you control.**
+
+A cloud + AI platform by [ChirpStack LLP](https://chirpstackindia.com) (India) and WarbleCloud LLC (United States). Bring your cloud, keep control of your infrastructure and telemetry, and introduce agentic operations with explicit human governance.
+
+## Latest Suite & Offerings
+
+| Surface | Role | Key Offerings |
+|---|---|---|
+| **[warblecloud.com](https://warblecloud.com)** | Canonical corporate & commercial hub | **Platform** (Overview, AI Software Factory, Agentic Operations, BYOC) · **Products** (Reflexion-AI, FRAKMA-X, Infrastructure Tooling) · **Advisory** (Murmuration, Fitment Assessment) · **Resources** · **Pricing** |
+| **[warblecloud.xyz](https://warblecloud.xyz)** | Campaign, discovery & onboarding ledger portal | Time-bound campaigns, Fitment/ROI discovery, and onboarding ledger tracking |
+| **[warbleoss.org](https://warbleoss.org)** | Open-source community & documentation | **warble-flock** (formerly Warble Army), **Fenward** (formerly Heron Ops), **Thornward** (formerly ShrikeOps), **Ruffle EX** (formerly Starling EX — naming review tracked), **Warble Linux** |
+| **[frakma.io](https://frakma.io)** | FRAKMA-X developer ecosystem | GitOps-native AI/ML infrastructure & MLOps platform |
+
+> **Transparency note:** **Avirka** and **Phronix** are internal architecture terminology and are not marketed as production offerings (Avirka is gated on `warble-brain#75`). Open-source CNCF Sandbox readiness is tracked carefully — projects are **not** CNCF projects until officially accepted.
 
 We build agentic systems and Kubernetes-native tooling so teams can operate, secure, and reason about their estate: MCP servers for cluster ops, Actor/Critic remediation, policy and Helm safety gates, sandbox Linux images, and an AIOps model stack. Public work lives in this organization and at [warbleoss.org](https://warbleoss.org); the commercial platform is at [warblecloud.com](https://warblecloud.com).
 
