@@ -111,7 +111,7 @@ Ruffle MCP executes changes and remediation with controlled access. The public r
 
 <br>
 
-ShrikeOps finds risks, vulnerabilities, and drift. It consumes SBOMs and aligns with an LFX Security scanning view. Alignment with public standards is not a certification or a compliance claim. Public repos: [shrikeops](https://github.com/warbletech/shrikeops) and [shrikeops-demo](https://github.com/warbletech/shrikeops-demo).
+ShrikeOps finds risks, vulnerabilities, and drift. It consumes SBOMs and aligns with an LFX Security scanning view. Alignment with public standards is not a certification or a compliance claim. The public repositories are [thornward](https://github.com/warbletech/thornward) and [thornward-demo](https://github.com/warbletech/thornward-demo) (formerly ShrikeOps).
 
 </details>
 
@@ -166,7 +166,7 @@ Bring your own cloud. Open building blocks live at [warbleoss.org](https://warbl
 | Project | Name note | Role |
 |---|---|---|
 | [fenward](https://github.com/warbletech/fenward) | Formerly Heron Ops | Read-first Kubernetes MCP. Live cluster state for agents. |
-| [shrikeops](https://github.com/warbletech/shrikeops) | ShrikeOps | Hunts misconfigurations, CVEs, and deprecated APIs before production. |
+| [thornward](https://github.com/warbletech/thornward) | Formerly ShrikeOps | Manifest and Helm safety gate before production. |
 | [starling](https://github.com/warbletech/starling) | Ruffle MCP in public copy | Kubernetes MCP release channel. Source stays in warble-core. |
 | [starling-ex](https://github.com/warbletech/starling-ex) | Ruffle EX in public copy | Operator for functions, alerts, and API keys. Chart name stays `starling-ex`. |
 | [warble-army](https://github.com/warbletech/warble-army) | warble-flock in public copy | Umbrella for the flock. Repository name has not changed. |
